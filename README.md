@@ -1,5 +1,8 @@
 # `pqc-identity-sim` — Post-Quantum Digital Identity Migration & Crypto-Agility Simulator
 
+[![CI](https://github.com/frowed4312/pqc-identity-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/frowed4312/pqc-identity-sim/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+
 A clean-room, open-source quantitative modeling and policy simulation suite analyzing the transition of Digital Identity / Verifiable Presentation (VP) systems from **Ed25519** to **NIST FIPS 204 ML-DSA-65** and **Hybrid (Ed25519 + ML-DSA-65)**.
 
 ## Key Engineering Analyses Modeled
